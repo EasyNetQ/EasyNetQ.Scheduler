@@ -1,0 +1,34 @@
+<Solution>
+  <Folder Name="/DatabaseScripts/" />
+  <Folder Name="/DatabaseScripts/EasyNetQ.Scheduler/" />
+  <Folder Name="/DatabaseScripts/EasyNetQ.Scheduler/mssql/">
+    <File Path="../DatabaseScripts/EasyNetQ.Scheduler/mssql/CreateWorkTables.sql" />
+    <File Path="../DatabaseScripts/EasyNetQ.Scheduler/mssql/uspAddNewMessageToSchedule.sql" />
+    <File Path="../DatabaseScripts/EasyNetQ.Scheduler/mssql/uspCancelScheduledMessages.sql" />
+    <File Path="../DatabaseScripts/EasyNetQ.Scheduler/mssql/uspGetNextBatchOfMessages.sql" />
+    <File Path="../DatabaseScripts/EasyNetQ.Scheduler/mssql/uspMarkWorkItemForPurge.sql" />
+    <File Path="../DatabaseScripts/EasyNetQ.Scheduler/mssql/uspWorkItemsSelfPurge.sql" />
+  </Folder>
+  <Folder Name="/DatabaseScripts/EasyNetQ.Scheduler/postgres/">
+    <File Path="../DatabaseScripts/EasyNetQ.Scheduler/postgres/CreateWorkTables.sql" />
+    <File Path="../DatabaseScripts/EasyNetQ.Scheduler/postgres/uspAddNewMessageToSchedule.sql" />
+    <File Path="../DatabaseScripts/EasyNetQ.Scheduler/postgres/uspCancelScheduledMessages.sql" />
+    <File Path="../DatabaseScripts/EasyNetQ.Scheduler/postgres/uspGetNextBatchOfMessages.sql" />
+    <File Path="../DatabaseScripts/EasyNetQ.Scheduler/postgres/uspMarkWorkItemForPurge.sql" />
+    <File Path="../DatabaseScripts/EasyNetQ.Scheduler/postgres/uspWorkItemsSelfPurge.sql" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="../.editorconfig" />
+    <File Path="../.github/workflows/ci.yml" />
+    <File Path="../global.json" />
+    <File Path="../README.md" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="NuGet.Config" />
+  </Folder>
+  <Project Path="EasyNetQ.ExternalScheduler/EasyNetQ.ExternalScheduler.csproj" />
+  <Project Path="EasyNetQ.Scheduler.Mongo.Tests/EasyNetQ.Scheduler.Mongo.Tests.csproj" />
+  <Project Path="EasyNetQ.Scheduler.Mongo/EasyNetQ.Scheduler.Mongo.csproj" />
+  <Project Path="EasyNetQ.Scheduler.Tests/EasyNetQ.Scheduler.Tests.csproj" />
+  <Project Path="EasyNetQ.Scheduler/EasyNetQ.Scheduler.csproj" />
+</Solution>
