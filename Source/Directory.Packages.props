@@ -4,21 +4,21 @@
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="Devart.Data.PostgreSql" Version="8.1.134" />
-    <PackageVersion Include="EasyNetQ" Version="5.5.0" />
-    <PackageVersion Include="log4net" Version="3.3.0" />
-    <PackageVersion Include="Microsoft.Data.SqlClient" Version="5.2.3" />
-    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.1" />
+    <PackageVersion Include="Devart.Data.PostgreSql" Version="9.3.268" />
+    <PackageVersion Include="EasyNetQ" Version="8.1.11" />
+    <PackageVersion Include="log4net" Version="3.6.0" />
+    <PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="MinVer" Version="8.0.0" />
-    <PackageVersion Include="MongoDB.Driver" Version="2.30.0" />
+    <PackageVersion Include="MongoDB.Driver" Version="3.14.1" />
     <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
-    <PackageVersion Include="Npgsql" Version="8.0.9" />
+    <PackageVersion Include="Npgsql" Version="11.0.0" />
     <PackageVersion Include="NSubstitute" Version="6.2.0" />
-    <PackageVersion Include="RabbitMQ.Client" Version="6.2.4" />
-    <PackageVersion Include="System.Configuration.ConfigurationManager" Version="10.0.15" />
+    <PackageVersion Include="RabbitMQ.Client" Version="7.3.0" />
+    <PackageVersion Include="System.Configuration.ConfigurationManager" Version="11.0.1" />
     <PackageVersion Include="Topshelf" Version="4.3.0" />
     <PackageVersion Include="xunit" Version="2.9.3" />
-    <PackageVersion Include="xunit.runner.visualstudio" Version="3.1.5" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
   </ItemGroup>
   <!-- Patched transitive versions of MongoDB.Driver 2.x dependencies -->
   <ItemGroup>
